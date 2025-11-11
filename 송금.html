@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>카카오페이 송금</title>
+  <!-- 카카오 SDK 불러오기 -->
+  <script src="https://developers.kakao.com/sdk/js/kakao.js"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      background-color: #fee500;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📢 송금을 하시겠습니까?</h1>
+  <p>친구에게 카카오페이를 이용해 송금해보세요</p>
+  <button onclick="sendFoolMessage()">카카오톡으로 공유하기</button>
+
+  <script>
+    // JavaScript 키로 초기화
+    Kakao.init("b1c8f4f7ec48ad7426b93006ba1364f2");
+
+    function sendFoolMessage() {
+      Kakao.Link.sendCustom({
+        templateId: 125826
+      });
+    }
+  </script>
+
+</body>
+</html>
